@@ -1,0 +1,114 @@
+{
+  "theme": "dark",
+  "archetype": "Electric & Neon (Archetype 7) merged with Jewel & Luxury (Archetype 5) for a Cinematic Futuristic Enterprise feel.",
+  "typography": {
+    "headings": {
+      "fontFamily": "Outfit, sans-serif",
+      "weights": ["400", "700"],
+      "classes": "font-sans tracking-tight"
+    },
+    "body": {
+      "fontFamily": "IBM Plex Sans, sans-serif",
+      "weights": ["400", "500"],
+      "classes": "font-sans text-slate-300"
+    },
+    "mono": {
+      "fontFamily": "JetBrains Mono, monospace",
+      "classes": "font-mono text-cyan-400 tracking-wider"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tighter text-white",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white",
+      "h3": "text-xl sm:text-2xl font-semibold text-white",
+      "body": "text-base text-slate-300 leading-relaxed",
+      "label": "text-xs font-mono uppercase tracking-[0.2em] text-cyan-400"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#050816",
+      "secondary": "#0A0D1F",
+      "tailwind": "bg-[#050816]"
+    },
+    "primary": {
+      "DEFAULT": "#00F0FF",
+      "hover": "#33F3FF",
+      "tailwind": "text-[#00F0FF] bg-[#00F0FF]"
+    },
+    "accent": {
+      "DEFAULT": "#6600FF",
+      "hover": "#8033FF",
+      "tailwind": "text-[#6600FF]"
+    },
+    "surface": {
+      "glass": "bg-black/40 backdrop-blur-2xl border border-white/10",
+      "card": "bg-[#0A0D1F]/80 border border-white/5",
+      "neon_glow": "drop-shadow-[0_0_15px_rgba(0,240,255,0.5)]"
+    }
+  },
+  "layout": {
+    "spacing": "p-6 md:p-12 lg:p-24 for marketing, p-4 md:p-6 for dashboard",
+    "grids": {
+      "marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 (Tetris Mode)",
+      "dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 (Control Room Mode)"
+    }
+  },
+  "components": {
+    "buttons": "bg-[#050816]/50 border border-[#00F0FF] text-[#00F0FF] hover:bg-[#00F0FF] hover:text-[#050816] transition-all duration-300 shadow-[0_0_15px_rgba(0,240,255,0.3)] hover:shadow-[0_0_25px_rgba(0,240,255,0.6)] backdrop-blur-md",
+    "cards": "bg-[#0A0D1F]/50 backdrop-blur-lg border border-white/10 hover:border-[#00F0FF]/50 transition-colors rounded-xl overflow-hidden",
+    "header": "fixed top-0 w-full bg-[#050816]/60 backdrop-blur-xl border-b border-white/10 z-50",
+    "live_room": "Central large video container (col-span-3) with glowing border, flanked by narrow tall metrics panels (col-span-1) with mono fonts and real-time waveforms."
+  },
+  "visual_enhancers": {
+    "effects": ["glassmorphism", "neon shadows", "cinematic lighting", "blur effects"],
+    "motion": "Framer Motion for smooth page transitions, hover states, and live metric updates.",
+    "icons": "lucide-react with neon colored strokes for active states"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1618598248058-b9447f9e897a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Abstract dark neon cyan waveform for the cinematic hero background."
+      },
+      {
+        "category": "ai_waveform_abstract",
+        "url": "https://images.pexels.com/photos/20087316/pexels-photo-20087316.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Vibrant blue abstract pattern for dashboard headers or live evaluation background texture."
+      },
+      {
+        "category": "trainer_portrait_1",
+        "url": "https://images.unsplash.com/photo-1750698545009-679820502908?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Professional trainer profile image."
+      },
+      {
+        "category": "trainer_portrait_2",
+        "url": "https://images.unsplash.com/photo-1652400744403-8f29705bd6a5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Professional trainer profile image 2."
+      },
+      {
+        "category": "sponsor_logo_1",
+        "url": "https://images.unsplash.com/photo-1777785113504-bcfa8171bdf0?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Enterprise client logo representation."
+      },
+      {
+        "category": "sponsor_logo_2",
+        "url": "https://images.unsplash.com/photo-1746047420047-03fc7a9b9226?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Enterprise client logo representation (Rivian)."
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast": "Ensure text over glassmorphism has minimum 4.5:1 ratio. Use drop shadows on text if background image varies.",
+    "testing": "All interactive elements (buttons, links, inputs) MUST have data-testid attributes (e.g., data-testid='start-evaluation-button')."
+  },
+  "instructions_to_main_agent": [
+    "Build standard React (.js or .jsx) files with Tailwind CSS. DO NOT USE .tsx.",
+    "Implement the landing page in a hybrid setup with Shadcn UI components.",
+    "Ensure all images are sourced from the media section above. DO NOT use placeholder services like via.placeholder.com.",
+    "Live Evaluation Room must look like an Iron Man HUD: centered video stream container, neon metrics, scrolling transcript, radar charts.",
+    "Use Recharts or Shadcn charts for the Trainer DNA Analytics with glowing cyan/violet lines.",
+    "Integrate Framer Motion for entrance animations and live UI updates.",
+    "Add 'data-testid' to all buttons, links, and forms."
+  ]
+}

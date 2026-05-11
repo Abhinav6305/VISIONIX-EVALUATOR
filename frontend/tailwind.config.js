@@ -5,6 +5,11 @@ module.exports = {
     "./src/**/*.{js,jsx,ts,tsx}",
     "./public/index.html"
   ],
+  safelist: [
+    "text-emerald-400","text-amber-400","text-cyan-400","text-violet-400","text-red-400",
+    "bg-emerald-400","bg-amber-400","bg-cyan-400","bg-violet-400","bg-red-400",
+    "border-emerald-400/30","border-amber-400/30","border-cyan-400/30","border-violet-400/30",
+  ],
   theme: {
   	extend: {
   		borderRadius: {
